@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/03_tokenizer.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 03 — Tokenizer
 
@@ -9,9 +9,9 @@ D3 is the text layer under every later milestone: `normalize(text, lang)`
 (`src/rinchen/split/rules.py`), and the SentencePiece tooling
 (`rinchen spm train` / `rinchen spm check`). This runbook covers retraining a
 model, adding a language, the sampling temperature, and updating the golden
-file. Why the rules are what they are lives in `DECISIONS.md` ([Decisions](Decisions)) (the 2026-11-06
+file. Why the rules are what they are lives in `DECISIONS.md` (the 2026-11-06
 entry and its "D3 follow-up" entry); the evidence behind the follow-up is in
-`docs/research/2026-11-06-mongolian-controls-and-spm-tags.md` ([Research-Mongolian-Controls-and-SPM-Tags](Research-Mongolian-Controls-and-SPM-Tags)).
+`docs/research/2026-11-06-mongolian-controls-and-spm-tags.md`.
 
 Every Rinchen SentencePiece model reserves 118 single-piece symbols: one
 `<2xx>` direction tag per registry language (10), `<bt> <ft> <t> </t> <r>

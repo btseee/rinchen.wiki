@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/01_acquisition.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # Runbook: 01 — Data Acquisition
 
@@ -13,7 +13,7 @@ fetching anything.
 ## Disk estimates
 
 Real production sources are not yet populated in `sources.yaml` (see
-`DECISIONS.md` ([Decisions](Decisions))'s 2026-10-30 entry — Rinchen is building its own standard
+`DECISIONS.md`'s 2026-10-30 entry — Rinchen is building its own standard
 dataset rather than seeding from the 7 candidates reviewed during D1).
 Once real sources are added, estimate disk usage per source from its
 registry entry before fetching `--all` on a constrained machine; OPUS

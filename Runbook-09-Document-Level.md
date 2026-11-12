@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/09_document_level.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 09 - Document-level translation
 
@@ -12,8 +12,8 @@ provenance rule, and resume it), the inference chunker `rinchen.infer.doc_chunke
 join them, split the model's output back, fall back to sentence-level translation when a window does not line up),
 two configs (`configs/eole/teacher_doc_tiny.yaml`, the CPU gate; `configs/eole/teacher_doc.yaml`, the 8-GPU prior)
 and the tiny doc model that is the STOP gate. The design, with the rulings T1 to T9 and the section of amendments
-made while building, is `docs/superpowers/specs/2026-11-09-d9-document-level-design.md` ([Spec-D9-Document-Level](Spec-D9-Document-Level)); the decisions are condensed
-in the 2026-11-09 entry "D9 document-level" of `DECISIONS.md` ([Decisions](Decisions)); the upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section
+made while building, is `docs/superpowers/specs/2026-11-09-d9-document-level-design.md`; the decisions are condensed
+in the 2026-11-09 entry "D9 document-level" of `DECISIONS.md`; the upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section
 "D9 findings"). The Eole facts come from a spike made before the design
 (`.superpowers/sdd/2026-11-08-d9-document-level/spike-findings.md`; Eole 0.6.4, CPU, toy data).
 

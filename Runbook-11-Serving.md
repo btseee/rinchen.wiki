@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/11_serving.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 11 - Export, quantisation and serving
 
@@ -11,8 +11,8 @@ command `rinchen translate` (standard input to standard output); the service `ri
 text, a graceful stop); the CPU container recipe (`docker/`); the packaging that lets an installed wheel load the language registry;
 and the gates: strict Eole/CTranslate2 parity, the int8 quantisation gate, the script-masking gate and the serving gate. The design,
 with the rulings T1 to T22 and a section of the amendments made while building (A1 to A23), is
-`docs/superpowers/specs/2026-11-09-d11-export-serving-design.md` ([Spec-D11-Export-Serving](Spec-D11-Export-Serving)); the decisions are condensed in the entries "2026-11-09: D11
-export, quantisation, serving: the rulings" and "2026-11-10: D11 review - corrections and fixes" of `DECISIONS.md` ([Decisions](Decisions)); the upstream facts
+`docs/superpowers/specs/2026-11-09-d11-export-serving-design.md`; the decisions are condensed in the entries "2026-11-09: D11
+export, quantisation, serving: the rulings" and "2026-11-10: D11 review - corrections and fixes" of `DECISIONS.md`; the upstream facts
 are in `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section "D11 findings"). The CTranslate2, Eole, FastAPI and Docker facts come from a spike made before the
 design (`.superpowers/sdd/2026-11-09-d11-export-serving/spike-findings.md`; Eole 0.6.4, CTranslate2 4.8.4, FastAPI 0.162.0, uvicorn
 0.54.0, CPU, toy data).

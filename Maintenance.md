@@ -114,7 +114,7 @@ In short, from the runbook, for an operator on a branch and never on `main`:
 4. Run `just gate`.
 5. Run the weekly reruns without the drift step (`rinchen maintain check --out-dir OUT_DIR --cadence weekly --no-drift`, adding `--export`, `--checkpoint` and `--corpus` for a real export) and keep every rerun the rule requires `ok`, never with a lowered floor.
 6. If a golden or a parity figure moved, decide whether it is a regression (roll back) or an intended change of the new version. In the second case check every moved value against an independent reference, only then regenerate the golden, and record the new golden and the reason in the same commit.
-7. Record the upgrade on the [Decisions](Decisions) page: package, old and new versions, the rule, the reruns and their results, the date. Merge through the usual review.
+7. Describe the upgrade in the pull request (package, old and new versions, the rule, the reruns and their results), refresh the [Stack](Stack) page, and merge through the usual review.
 
 Loosening an exact pin is a decision recorded before `pyproject.toml` changes; the upgrade then follows the same steps. A uv that writes a lock of another format version makes the check exit 3: teaching the reader the new layout is a code change with a fixture.
 

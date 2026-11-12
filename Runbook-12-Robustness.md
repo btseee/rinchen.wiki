@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/12_robustness.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 12 - Robustness
 
@@ -9,8 +9,8 @@ terms; the script of the output; and a source written in the traditional Mongoli
 (`rinchen.eval.robust_*`); the suite file that carries the triples and their annotations; a runner that asks an engine for the hypotheses or reads them from a file; the result
 `robustness.json` with one outcome per row; the command `rinchen eval robustness` with its manifest; a narrow `report.json` whose `robustness` block is what D13's and D15's reports embed;
 a deterministic toy that a tiny model is trained on in 190 s so that the metrics are measured on a real binary; and the gate. The design, with the rulings T1 to T20, the amendment
-C1 and a section of the amendments made while building (A1 to A24), is `docs/superpowers/specs/2026-11-10-d12-robustness-design.md` ([Spec-D12-Robustness](Spec-D12-Robustness)); the decisions are condensed in the entries
-"2026-11-10: D12 robustness: the rulings" and "2026-11-10: D12 review - corrections and fixes" of `DECISIONS.md` ([Decisions](Decisions)); the upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section "D12 findings"). The
+C1 and a section of the amendments made while building (A1 to A24), is `docs/superpowers/specs/2026-11-10-d12-robustness-design.md`; the decisions are condensed in the entries
+"2026-11-10: D12 robustness: the rulings" and "2026-11-10: D12 review - corrections and fixes" of `DECISIONS.md`; the upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section "D12 findings"). The
 facts about the engine, the toy and the metrics come from a spike made before the design (`.superpowers/sdd/2026-11-10-d12-robustness/spike-findings.md`; Eole 0.6.4,
 CTranslate2 4.8.4, sacrebleu 2.6.0, CPU, toy data).
 

@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/04_filtering_mining.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 04 - Filtering and mining
 
@@ -11,8 +11,8 @@ text from unaligned documents. It builds the corpus Parquet contract
 sentence aligner and a document matcher (`src/rinchen/mine/`), and two
 commands: `rinchen filter run` and `rinchen mine align`. The design, with the
 rulings that fill the gaps of the master plan and what each costs if wrong, is
-`docs/superpowers/specs/2026-11-06-d4-filtering-mining-design.md` ([Spec-D4-Filtering-Mining](Spec-D4-Filtering-Mining)); the
-decisions are condensed in the 2026-11-07 entry of `DECISIONS.md` ([Decisions](Decisions)).
+`docs/superpowers/specs/2026-11-06-d4-filtering-mining-design.md`; the
+decisions are condensed in the 2026-11-07 entry of `DECISIONS.md`.
 
 **Every threshold in this runbook is a prior that has never been tested on real
 data.** No real corpus exists in the repository yet (D1 fetched fixtures only),

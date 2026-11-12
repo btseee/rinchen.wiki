@@ -54,7 +54,7 @@ The procedure of [Runbook 01: acquisition](Runbook-01-Acquisition):
 1. Vet the candidate: read at least 100 random sentence pairs (parallel data) or 100 random documents (monolingual data) for script correctness, translation fidelity and clean content. Any issue rejects the candidate.
 2. Add an entry to `configs/data/sources.yaml` of one of the registry kinds.
 3. Check it with `rinchen data ls`, then fetch it with `rinchen data fetch --source <id>`.
-4. Record the result of the vetting, accepted or rejected, with the evidence, on the [Decisions](Decisions) page.
+4. Say in the pull request how the source was vetted, with the evidence, whether it is accepted or rejected.
 
 ```bash
 uv run --frozen --no-sync rinchen data ls

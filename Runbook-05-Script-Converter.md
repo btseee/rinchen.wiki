@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/05_script_converter.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 05 - Script converter
 
@@ -9,8 +9,8 @@ Mongolian script (`mn_Mong`): the package `rinchen.script_conv` and the command
 group `rinchen convert-script` (`build-data`, `train`, `export`, `apply`,
 `eval`). The design, with the rulings that fill the gaps of the master plan and
 what each costs if wrong, is
-`docs/superpowers/specs/2026-11-07-d5-script-converter-design.md` ([Spec-D5-Script-Converter](Spec-D5-Script-Converter)); the decisions
-are condensed in the 2026-11-07 entry of `DECISIONS.md` ([Decisions](Decisions)).
+`docs/superpowers/specs/2026-11-07-d5-script-converter-design.md`; the decisions
+are condensed in the 2026-11-07 entry of `DECISIONS.md`.
 
 **What D5 is.** A tested, trainable pipeline: a validator that keeps forbidden
 control characters out of the script it writes, a segmenter, the metrics, a rule

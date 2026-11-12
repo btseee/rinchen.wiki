@@ -46,17 +46,14 @@ These pages are written from the code and the configuration of the repository:
 - [Roadmap](Roadmap): the milestones, their STOP gates and the open gates.
 - [Contributing](Contributing): the development loop and the conventions.
 
-## The history pages
+## The reference pages
 
-These pages are faithful copies of the documents that used to live in the repository. They are records and are not rewritten:
+These pages describe how each part of the project is operated and what is known about it. This Wiki describes the current state of the code only; earlier designs, plans and decisions are in the git history of the repository and of this Wiki.
 
-- Runbooks, one per milestone: [Runbook 00: environment](Runbook-00-Environment), [Runbook 01: acquisition](Runbook-01-Acquisition), [Runbook 02: human test sets](Runbook-02-Human-Testsets), [Runbook 03: tokenizer](Runbook-03-Tokenizer), [Runbook 04: filtering and mining](Runbook-04-Filtering-Mining), [Runbook 05: script converter](Runbook-05-Script-Converter), [Runbook 06: synthetic data](Runbook-06-Synthetic), [Runbook 07: ablations](Runbook-07-Ablations), [Runbook 08: teacher](Runbook-08-Teacher), [Runbook 09: document level](Runbook-09-Document-Level), [Runbook 10: distillation](Runbook-10-Distillation), [Runbook 11: serving](Runbook-11-Serving), [Runbook 12: robustness](Runbook-12-Robustness), [Runbook 13: release](Runbook-13-Release), [Runbook 14: maintenance](Runbook-14-Maintenance), [Runbook 15: tiny pipeline](Runbook-15-Tiny-Pipeline).
-- Specs and plans: one `Spec-...` and one `Plan-...` page per design and plan document, for example [Spec D15: tiny pipeline](Spec-D15-Tiny-Pipeline) and [Plan D15: tiny pipeline](Plan-D15-Tiny-Pipeline). The sidebar lists all of them.
-- Research: [the master plan D0 to D15](Research-Master-Plan-D0-D15), [the Python 3.14 stack and prompt](Research-Python-314-Stack-and-Prompt) (superseded, kept as evidence) and [Mongolian controls and SentencePiece tags](Research-Mongolian-Controls-and-SPM-Tags).
-- [Stack](Stack): the resolved package versions as a hand snapshot.
+- Runbooks, one per area: [Runbook 00: environment](Runbook-00-Environment), [Runbook 01: acquisition](Runbook-01-Acquisition), [Runbook 02: human test sets](Runbook-02-Human-Testsets), [Runbook 03: tokenizer](Runbook-03-Tokenizer), [Runbook 04: filtering and mining](Runbook-04-Filtering-Mining), [Runbook 05: script converter](Runbook-05-Script-Converter), [Runbook 06: synthetic data](Runbook-06-Synthetic), [Runbook 07: ablations](Runbook-07-Ablations), [Runbook 08: teacher](Runbook-08-Teacher), [Runbook 09: document level](Runbook-09-Document-Level), [Runbook 10: distillation](Runbook-10-Distillation), [Runbook 11: serving](Runbook-11-Serving), [Runbook 12: robustness](Runbook-12-Robustness), [Runbook 13: release](Runbook-13-Release), [Runbook 14: maintenance](Runbook-14-Maintenance), [Runbook 15: tiny pipeline](Runbook-15-Tiny-Pipeline).
+- [Stack](Stack): the resolved package versions.
 - [Verification Log](Verification-Log): the upstream facts checked against the installed packages.
-- [State](State): the project state, milestone by milestone.
-- [Decisions](Decisions): every recorded decision, one page each.
+- [State](State): the current status, the open gates and the next steps.
 
 ## In the repository
 
@@ -66,8 +63,6 @@ These pages are faithful copies of the documents that used to live in the reposi
 - [SECURITY](https://github.com/btseee/rinchen/blob/main/.github/SECURITY.md)
 - [ACCESSIBILITY](https://github.com/btseee/rinchen/blob/main/ACCESSIBILITY.md)
 - [CODE_OF_CONDUCT](https://github.com/btseee/rinchen/blob/main/.github/CODE_OF_CONDUCT.md)
-
-The community files are being added by a separate change and did not exist on `main` at commit `bfe3d20`, so these four links are not verified.
 
 ---
 

@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/00_environment.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # Runbook: 00 — Environment
 

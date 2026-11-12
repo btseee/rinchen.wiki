@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/08_teacher.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 08 - Teacher training
 
@@ -12,9 +12,9 @@ ablation uses, without training), the modules behind them (checkpoint completene
 training-log curves and a loss gate, the GPU rules, the run lock), and two configs:
 `configs/eole/teacher.yaml` (the 8-GPU prior) and `configs/eole/teacher_tiny.yaml` (the CPU gate).
 The design, with the rulings that fill the gaps of the master plan and what each costs if wrong, is
-`docs/superpowers/specs/2026-11-08-d8-teacher-training-design.md` ([Spec-D8-Teacher-Training](Spec-D8-Teacher-Training)) (amended to the finished code, with
+`docs/superpowers/specs/2026-11-08-d8-teacher-training-design.md` (amended to the finished code, with
 a section listing each ruling and decision made while building); the decisions are condensed in the
-2026-11-08 entry "D8 teacher training" of `DECISIONS.md` ([Decisions](Decisions)); the upstream facts are in
+2026-11-08 entry "D8 teacher training" of `DECISIONS.md`; the upstream facts are in
 `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section "D8 findings"). The Eole facts come from a spike made before the design
 (`.superpowers/sdd/2026-11-08-d8-teacher-training/spike-findings.md`; Eole 0.6.4, CPU, toy data).
 
@@ -941,7 +941,7 @@ one line in the log):
 reaches `launch` without it gets Eole's default of 32,768 tokens, which would cut a 128,000-piece
 vocabulary and the reserved symbols appended at its end, so `launch` refuses it and names the value to state
 (D9 re-review, M1; see runbook 09)). **No value was
-measured; each is a prior.** Master plan = `docs/research/2026-10-29-rinchen-dev-agent-prompt.md` ([Research-Master-Plan-D0-D15](Research-Master-Plan-D0-D15)), lines
+measured; each is a prior.** Master plan = `docs/research/2026-10-29-rinchen-dev-agent-prompt.md`, lines
 511 to 516 (the comments of the config cite 511 to 514; the dropout, `train_steps`, `valid_steps` and
 `early_stopping` of the plan are on 515 and the metrics on 516).
 

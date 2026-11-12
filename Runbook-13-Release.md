@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/13_release.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 13 - Final evaluation and release
 
@@ -12,7 +12,7 @@ integer statistics (`rinchen.metrics`); our own exact paired bootstrap of 1,000 
 `run.json` per run, the aggregate `report.json` and `report.md` (`rinchen eval report`) that embed D12's robustness block with its coverage; the seam through which COMET and MetricX scores
 enter; the model card, the staging directory and the Hub upload plan (`rinchen.export.model_card`, `release`, `hub`; `rinchen release stage|hub`) with a dry run that lists exactly what would leave
 the machine; `.github/workflows/release.yml`; the toy-based gate. The design, with the rulings T1 to T23, the amendments C2 to C4 and a section of the amendments made while building (A1 to A26), is
-`docs/superpowers/specs/2026-11-10-d13-release-design.md` ([Spec-D13-Release](Spec-D13-Release)); the decisions are condensed in the entry "2026-11-11: D13 release: the rulings, the review and the limits" of `DECISIONS.md` ([Decisions](Decisions)); the
+`docs/superpowers/specs/2026-11-10-d13-release-design.md`; the decisions are condensed in the entry "2026-11-11: D13 release: the rulings, the review and the limits" of `DECISIONS.md`; the
 upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section "D13 findings"). The facts about sacrebleu, the bootstrap, `datasets`, `huggingface_hub`, the engine and the toy come from a spike made before the
 design (`.superpowers/sdd/2026-11-10-d13-release/spike-findings.md`, findings F1 to F18; sacrebleu 2.6.0, numpy 2.5.4, datasets 5.1.0, huggingface_hub 2.3.0, Eole 0.6.4, CTranslate2 4.8.4, CPU, toy data).
 

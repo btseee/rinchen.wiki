@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/07_ablations.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 07 - Multilingual ablations
 
@@ -9,8 +9,8 @@ renderer and runner, temperature mixing of the training corpora with integer wei
 mixture, a development-set evaluation harness and the ablation run with its results tables), the
 matrix config `rinchen.config.ablation` and the command `rinchen train ablate`. The design, with the
 rulings that fill the gaps of the master plan and what each costs if wrong, is
-`docs/superpowers/specs/2026-11-08-d7-multilingual-ablations-design.md` ([Spec-D7-Multilingual-Ablations](Spec-D7-Multilingual-Ablations)); the decisions are condensed
-in the 2026-11-08 entry of `DECISIONS.md` ([Decisions](Decisions)); the upstream facts it relies on are in `docs/VERIFY.md` ([Verification-Log](Verification-Log))
+`docs/superpowers/specs/2026-11-08-d7-multilingual-ablations-design.md`; the decisions are condensed
+in the 2026-11-08 entry of `DECISIONS.md`; the upstream facts it relies on are in `docs/VERIFY.md` ([Verification-Log](Verification-Log))
 (section "D7 findings").
 
 **What D7 is.** A tested pipeline that expands an ablation matrix (the temperature of the corpus
@@ -841,7 +841,7 @@ Findings of the reviews that were parked and not fixed, one line each:
   D6 prints on standard error and removes it right before the first output.
 - The fingerprint holds absolute paths through the config text (moving a run retrains it).
 - `source_collision_rate` is one number for the run, repeated on every row.
-- The plan document (`docs/superpowers/plans/2026-11-08-d7-multilingual-ablations.md` ([Plan-D7-Multilingual-Ablations](Plan-D7-Multilingual-Ablations))) still says
+- The plan document (`docs/superpowers/plans/2026-11-08-d7-multilingual-ablations.md`) still says
   "effective epochs" where the design says `upsampling`.
 
 ## Measured numbers

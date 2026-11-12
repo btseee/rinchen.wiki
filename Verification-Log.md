@@ -1,10 +1,10 @@
-> Moved from `docs/VERIFY.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # VERIFY.md
 
 Every unverified fact from the master plan gets a row here once its
 owning milestone implements a doctor check for it, per
-`docs/research/2026-10-29-rinchen-dev-agent-prompt.md` ([Research-Master-Plan-D0-D15](Research-Master-Plan-D0-D15))'s state-file
+`docs/research/2026-10-29-rinchen-dev-agent-prompt.md`'s state-file
 convention. This file grows across D0-D15; it is not meant to be
 complete until the project is.
 

@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/14_maintenance.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 14 - Maintenance
 
@@ -8,8 +8,8 @@ D14 says whether the stack the project stands on is still the stack its lock fil
 checks still come out the same. It builds: the command `rinchen maintain check` and its library (`rinchen.maintain`: the lock reader, the environment check, the parser of a dry run and the drift table, the command runner, the parity reruns, the report and its
 Markdown, the order of the steps), the closed configuration `configs/maintain/maintain.yaml` (the uv argument lists and their bounds, the pin rules, the reruns with their cadences and bounds; `rinchen.config.maintain`), the report `maintain_report.json` with
 its Markdown summary and a manifest that records every resolved package version and the lock file's SHA-256, the workflow `.github/workflows/nightly.yml`, and this runbook (the upgrade procedure, the rollback, what each failure means). The design, with the
-rulings M1 to M19 and a section of the amendments made while building and after the review (A1 to A24), is `docs/superpowers/specs/2026-11-11-d14-maintenance-design.md` ([Spec-D14-Maintenance](Spec-D14-Maintenance)); the decisions are condensed in the entry "2026-11-11: D14 maintenance loop: the rulings and the limits" of
-`DECISIONS.md` ([Decisions](Decisions)) and corrected by its entry "2026-11-11: D14 review, fix wave and re-review"; the upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section "D14 findings"). The facts about `uv`, `uv.lock`, the doctor, pytest, the parity commands, the costs and the workflow draft come from a spike made before the design
+rulings M1 to M19 and a section of the amendments made while building and after the review (A1 to A24), is `docs/superpowers/specs/2026-11-11-d14-maintenance-design.md`; the decisions are condensed in the entry "2026-11-11: D14 maintenance loop: the rulings and the limits" of
+`DECISIONS.md` and corrected by its entry "2026-11-11: D14 review, fix wave and re-review"; the upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section "D14 findings"). The facts about `uv`, `uv.lock`, the doctor, pytest, the parity commands, the costs and the workflow draft come from a spike made before the design
 (`.superpowers/sdd/2026-11-11-d14-maintenance/spike-findings.md`, findings F1 to F18; uv 0.13.7, Eole 0.6.4, CTranslate2 4.8.4, sacrebleu 2.6.0, numpy 2.5.4, CPU, offline).
 
 **What D14 is.** A read-only check and a schedule for it. One command answers three questions with states that say what was and was not looked at: is this machine the stack the lock names and does the toolchain start (the CPU doctor checks, `uv lock --check`,

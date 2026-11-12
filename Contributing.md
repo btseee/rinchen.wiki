@@ -7,7 +7,7 @@ The community files (CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, the pull request t
 ## Before you start
 
 - Set up the environment as on [Getting Started](Getting-Started): CPython 3.14.x only, `uv sync --frozen --group dev`, a green `rinchen doctor`.
-- Read the [State](State) page for the current status and the [Decisions](Decisions) page for what is already settled. A recorded decision is not reopened without a new decision.
+- Read the [State](State) page for the current status and the open gates, and [Roadmap](Roadmap) for what is built and what is not.
 - Read the hard constraints of `CLAUDE.md` in the repository. The ones that most often matter for a change: CPython 3.14 only; every model trained from random initialisation; `position_encoding_type: SinusoidalInterleaved` in every Eole model; no rotary, relative, ALiBi, sliding-window or grouped-query attention in models meant for CTranslate2; no Inner Mongolian data and no Latin-script Mongolian; no tuning on FLORES+ devtest; tests before code; numeric thresholds are gates.
 
 ## Asking and reporting
@@ -52,7 +52,7 @@ If the change touches the pipeline, also run `just tiny` and check that `verdict
 - One logical change per commit, with its tests.
 - The subject says what the commit does in plain words. The history uses a milestone prefix for milestone work, for example `D15: fix the Markdown showing a failing value as meeting its bound` or `D15: the tiny gate`, and `fix: ...` for a fix outside a milestone.
 - Never rewrite published history (no amend, rebase or force push of a shared branch).
-- A change of `uv.lock` or `pyproject.toml` follows the upgrade procedure on [Maintenance](Maintenance) and is recorded as a decision.
+- A change of `uv.lock` or `pyproject.toml` follows the upgrade procedure on [Maintenance](Maintenance) and is described in the pull request.
 
 ## Pull requests
 
@@ -60,18 +60,18 @@ If the change touches the pipeline, also run `just tiny` and check that `verdict
 - Whatever the template's exact wording (it is not verified here, see above), a pull request shows a test written first, no numeric threshold lowered, fixtures committed as files, and the documentation on this Wiki updated where the change affects it.
 - CI runs the `gate` and `tiny` jobs on every pull request ([CI and Workflows](CI-and-Workflows)).
 
-## Where the history lives
+## Where to find things
 
 | What | Where |
 | --- | --- |
-| the current state and the milestone history | [State](State) |
-| every recorded decision | [Decisions](Decisions) |
+| the current status and the open gates | [State](State) |
+| what is built and what is not | [Roadmap](Roadmap) |
 | how to operate each stage | the runbooks, [Runbook 00: environment](Runbook-00-Environment) to [Runbook 15: tiny pipeline](Runbook-15-Tiny-Pipeline) |
-| the designs and the plans of each milestone | the `Spec-...` and `Plan-...` pages, for example [Spec D15: tiny pipeline](Spec-D15-Tiny-Pipeline) and [Plan D15: tiny pipeline](Plan-D15-Tiny-Pipeline) |
 | upstream facts checked against the installed packages | [Verification Log](Verification-Log) |
 | the resolved package versions | [Stack](Stack) and the manifests under `manifests/` in the repository |
+| why a change was made | the commit message and the pull request; the Wiki describes the current state only |
 
-When your change settles a lasting question, add a decision; when it changes how a stage is operated, update the guide page and say so in the pull request.
+When your change alters how something works or is operated, update the matching Wiki page in the same change and say so in the pull request.
 
 ---
 

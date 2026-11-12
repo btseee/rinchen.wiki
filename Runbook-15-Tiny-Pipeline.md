@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/15_tiny_pipeline.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 15 - The tiny pipeline
 
@@ -8,7 +8,7 @@ D15 runs the whole project once, small, on the CPU, and says what happened. One 
 the corpus, the filter, SentencePiece, the script converter, synthetic data from a fake chat server, the preparation, training and averaging of a tiny multilingual Eole model, two CTranslate2 exports, their parity, the service in process, robustness and evaluation)
 and writes `report.json` (schema `rinchen.tiny/1`), `report.md` and, last, `manifest.json`. It builds the command and its library (`rinchen.tiny`), the closed configuration (`rinchen.config.tiny`, `configs/tiny/tiny.yaml`), the Eole base config `configs/eole/tiny.yaml`,
 the fixtures `tests/fixtures/parallel/*.tsv` with their generator `scripts/build_parallel_fixtures.py`, the `tiny` job of `ci.yml`, the gate and this runbook. The design, with the rulings P1 to P20 and a section of the amendments made while building (A1 to A31, and A32 to A40 for the combined review and its three fix waves), is
-`docs/superpowers/specs/2026-11-11-d15-tiny-pipeline-design.md` ([Spec-D15-Tiny-Pipeline](Spec-D15-Tiny-Pipeline)); the decisions are condensed in the entry "2026-11-12: D15 tiny pipeline: the rulings, the build and the limits" of `DECISIONS.md` ([Decisions](Decisions)); the upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section "D15 findings"). The facts about the stages,
+`docs/superpowers/specs/2026-11-11-d15-tiny-pipeline-design.md`; the decisions are condensed in the entry "2026-11-12: D15 tiny pipeline: the rulings, the build and the limits" of `DECISIONS.md`; the upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log)) (section "D15 findings"). The facts about the stages,
 their costs and the candidate fixtures come from a spike made before the design (`.superpowers/sdd/2026-11-11-d15-tiny-pipeline/spike-findings.md`, findings F1 to F18; Eole 0.6.4, CTranslate2 4.8.4, sacrebleu 2.6.0, SentencePiece 0.2.1, CPU, offline).
 
 **What D15 is.** A machinery check. It proves that the stages of D1 to D13 still fit together: that the commands accept each other's files, that every guard, manifest and exit code is the one the operator's commands have, that a model trained from random initialisation on templated sentences

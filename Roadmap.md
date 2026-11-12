@@ -1,6 +1,6 @@
 # Roadmap
 
-The master plan ([the master plan D0 to D15](Research-Master-Plan-D0-D15)) has sixteen milestones. Each has tests written first, numeric thresholds, a runbook and a STOP gate that must pass before the next milestone starts. This page lists them with their status as [State](State) records it, then the gates that are still open and the work ordered next.
+The project is built in sixteen milestones, D0 to D15. Each has tests written first, numeric thresholds, a runbook and a STOP gate that must pass before the next milestone starts. This page lists them with their status as [State](State) records it, then the gates that are still open and the work ordered next.
 
 All sixteen milestones are built. On 2026-11-12 the branches of D6 to D15 were fast-forwarded into `main` and pushed. Every milestone after D2 met its STOP gate on toy data, on the CPU, without a GPU and without real data; the gates that need those stay open.
 

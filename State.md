@@ -1,6 +1,6 @@
-> Moved from `STATE.md` (repository snapshot `bfe3d20`); this page is a living page, copied from `STATE.md` at snapshot bfe3d20 and updated in place from now on.
+# State
 
-Current status of the project; the history of each milestone is in the State-History pages.
+The current status of the project: what is met, the open gates, the branches and the next steps. This page is updated in the same change as the code; earlier states are in the git history of this Wiki.
 
 | `<mission>` item | Met by | State |
 |---|---|---|
@@ -44,28 +44,3 @@ whole-branch review of D8 ran (above); its fix wave's scoped re-review approved 
 that needed code is fixed (`D8: re-review minors`).
 
 Next step: nothing of D15's own build or review is pending: the combined review (two independent readers, `412bf84..8386aed`), its fix wave in three parts (`8386aed..08848c1`) and a scoped re-review of the first two parts ran and are recorded above, and the limits they left open are in the runbook's "Known limits" (the null block of `report_blocks`, the `GracefulRunner` decision and the others listed above); only an independent reader for the three commits of W3 (`94bf095..08848c1`) was not asked for. D15 is the last milestone of the master plan (D0 to D15): `just tiny` is the real pipeline and the nightly job already runs it after the maintenance check (D15 decided that `just tiny` does not call `rinchen maintain check`; it calls `check_environment` in process). Merging and pushing the stacked branches (D6 to D15) was done on 2026-11-12 (see Branch status). The work that remains is the owner's: the `GracefulRunner` decision (D15's subclass as built, or the one-line fix at the root in D14's `SubprocessRunner`), reading the first run of `ci.yml` (started by that push) and of `nightly.yml` on GitHub (the `tiny` job's 45 minutes, loopback sockets, `hashFiles` and the minutes budget are UNMEASURED until then), the 4-core time, one real run of `rinchen maintain check` whose `logs/drift.log` becomes the first recorded fixture of a real change (D14's open question 1), and everything that needs real data, a GPU or a reader (the open gates above and the D3 to D14 gates). `just accept` stays a stub until the full definition of done is met (the table above).
-
----
-
-**Index of the State-History pages.** STATE.md was one narrative file of about 194 KB. Everything except the status block above (its lines 1059 to 1100) is copied, in its original order and without a change of wording, into the pages below, cut at paragraph boundaries.
-
-| Page | Lines of STATE.md | Holds |
-|---|---|---|
-| [State-History-D0-D1](State-History-D0-D1) | 1 to 31 | The opening (the plan switch of 2026-10-29) and D0 and D1 done: the summary paragraph |
-| [State-History-D2](State-History-D2) | 33 to 69 | D2 done: the summary paragraph |
-| [State-History-D3](State-History-D3) | 71 to 189 | D3, the notes for D4 and the D3 research follow-up |
-| [State-History-D4](State-History-D4) | 191 to 283 | D4 and the fixes after its review |
-| [State-History-D5](State-History-D5) | 285 to 365 | D5 |
-| [State-History-D6](State-History-D6) | 367 to 462 | D6 |
-| [State-History-D7](State-History-D7) | 464 to 575 | D7 |
-| [State-History-D8](State-History-D8) | 577 to 691 | D8 |
-| [State-History-D9](State-History-D9) | 693 to 807 | D9 |
-| [State-History-D10](State-History-D10) | 809 to 907 | D10 |
-| [State-History-D11](State-History-D11) | 909 to 970 | D11 |
-| [State-History-D12](State-History-D12) | 972 to 1033 | D12 |
-| [State-History-D13](State-History-D13) | 1035 to 1040 | D13 |
-| [State-History-D14](State-History-D14) | 1042 to 1047 | D14 |
-| [State-History-D15](State-History-D15) | 1049 to 1057 | D15 (the status block that follows it in the file is on the State page) |
-| [State-History-D0-D1-Detail](State-History-D0-D1-Detail) | 1102 to 1205 | The older, longer notes on D0 and D1 and the review fixes of 2026-10-30 |
-| [State-History-D2-Detail](State-History-D2-Detail) | 1207 to 1286 | The older, longer notes on D2 |
-| [State-History-Phase0](State-History-Phase0) | 1288 to 1394 | The scaffold, the Phase 0 probe, the CI sequence and the blockers of Phase 0 |

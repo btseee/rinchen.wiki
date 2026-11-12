@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/06_synthetic.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 06 - Synthetic data
 
@@ -9,8 +9,8 @@ selection), the package `rinchen.synth` (prompts, three translator backends,
 deterministic sharding with crash-safe resume, candidate selection, and the back- and
 forward-translation job runners) and the command `rinchen synth run`. The design, with
 the rulings that fill the gaps of the master plan and what each costs if wrong, is
-`docs/superpowers/specs/2026-11-08-d6-synthetic-data-design.md` ([Spec-D6-Synthetic-Data](Spec-D6-Synthetic-Data)); the decisions are
-condensed in the 2026-11-08 entry of `DECISIONS.md` ([Decisions](Decisions)).
+`docs/superpowers/specs/2026-11-08-d6-synthetic-data-design.md`; the decisions are
+condensed in the 2026-11-08 entry of `DECISIONS.md`.
 
 **What D6 is.** A tested pipeline that turns a monolingual Parquet file into synthetic
 parallel text: a generator (an LLM behind an OpenAI-compatible or llama.cpp server, or a

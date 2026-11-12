@@ -1,4 +1,4 @@
-> Moved from `docs/runbooks/10_distillation.md` (repository snapshot `bfe3d20`); this page is a record and is not rewritten.
+> Interim notice: this page is being rewritten to describe the current state of the code only. Sentences that still mention milestones, tasks or documents that no longer exist are history and may be out of date.
 
 # 10 - Distillation and students
 
@@ -12,8 +12,8 @@ and lay out the data and the config of a student of another shape, with its own 
 `rinchen distill evaluate` (chrF and BLEU of any checkpoint of ours on the dev rows of the corpus files), the three
 student configs (`configs/eole/student_{server,edge,tiny}.yaml`) and the tiny student that is the STOP gate. Training
 is D8's `rinchen train launch`, unchanged. The design, with the rulings T1 to T16 and a section of the amendments made
-while building, is `docs/superpowers/specs/2026-11-09-d10-distillation-design.md` ([Spec-D10-Distillation](Spec-D10-Distillation)); the decisions are condensed in the
-2026-11-09 entries "D10 distillation", "D10 review" and "D10 re-review" of `DECISIONS.md` ([Decisions](Decisions)); the upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log))
+while building, is `docs/superpowers/specs/2026-11-09-d10-distillation-design.md`; the decisions are condensed in the
+2026-11-09 entries "D10 distillation", "D10 review" and "D10 re-review" of `DECISIONS.md`; the upstream facts are in `docs/VERIFY.md` ([Verification-Log](Verification-Log))
 (section "D10 findings"). The CTranslate2 and Eole facts come from a spike made before the design
 (`.superpowers/sdd/2026-11-09-d10-distillation/spike-findings.md`; Eole 0.6.4, CTranslate2 4.8.4, CPU, toy data).
 
@@ -839,7 +839,7 @@ it); all `SinusoidalInterleaved`, shared embeddings, no relative, rotary, ALiBi,
 | parameters (ARITHMETIC) | 190,845,963 (about 190.8 M) | 79,006,218 (about 79.0 M) | 138,201 for a vocabulary of 344 | 1,102,982,164 (about 1,103.0 M) |
 | fp32 weights | 0.76 GB | 0.32 GB | 0.55 MB | 4.41 GB |
 
-The shapes of the server and edge students are the master plan's (`docs/research/2026-10-29-rinchen-dev-agent-prompt.md` ([Research-Master-Plan-D0-D15](Research-Master-Plan-D0-D15)),
+The shapes of the server and edge students are the master plan's (`docs/research/2026-10-29-rinchen-dev-agent-prompt.md`,
 milestone D10: encoder 16, decoder 3, hidden 768 and encoder 12, decoder 2, hidden 512); the vocabulary is the student's own
 SentencePiece model (`configs/spm/student_64k.yaml`, 64,000 pieces, plus Eole's pad token: 64,001). **The counts are
 ARITHMETIC, not measurements**: the formula of runbook 08 (`V (H + 1) + L_enc (4H^2 + 2 H F + 4H) + L_dec (8H^2 + 2 H F +
