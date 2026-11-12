@@ -1,0 +1,100 @@
+**[Home](Home)**
+
+**Guide**
+
+- [Getting Started](Getting-Started)
+- [Architecture](Architecture)
+- [CLI Reference](CLI-Reference)
+- [Configuration](Configuration)
+- [Data Policy](Data-Policy)
+- [Training Pipeline](Training-Pipeline)
+- [Evaluation and Release](Evaluation-and-Release)
+- [Serving](Serving)
+- [Testing and Gates](Testing-and-Gates)
+- [CI and Workflows](CI-and-Workflows)
+- [Maintenance](Maintenance)
+- [Troubleshooting](Troubleshooting)
+- [Glossary](Glossary)
+- [Roadmap](Roadmap)
+- [Contributing](Contributing)
+
+**Runbooks**
+
+- [00 Environment](Runbook-00-Environment)
+- [01 Acquisition](Runbook-01-Acquisition)
+- [02 Human Testsets](Runbook-02-Human-Testsets)
+- [03 Tokenizer](Runbook-03-Tokenizer)
+- [04 Filtering Mining](Runbook-04-Filtering-Mining)
+- [05 Script Converter](Runbook-05-Script-Converter)
+- [06 Synthetic](Runbook-06-Synthetic)
+- [07 Ablations](Runbook-07-Ablations)
+- [08 Teacher](Runbook-08-Teacher)
+- [09 Document Level](Runbook-09-Document-Level)
+- [10 Distillation](Runbook-10-Distillation)
+- [11 Serving](Runbook-11-Serving)
+- [12 Robustness](Runbook-12-Robustness)
+- [13 Release](Runbook-13-Release)
+- [14 Maintenance](Runbook-14-Maintenance)
+- [15 Tiny Pipeline](Runbook-15-Tiny-Pipeline)
+
+**Specs**
+
+- [Phase0 Env Probe](Spec-Phase0-Env-Probe)
+- [Repo Scaffold](Spec-Repo-Scaffold)
+- [Adopt Dev Agent Prompt](Spec-Adopt-Dev-Agent-Prompt)
+- [Fasttext Wheel Shim](Spec-Fasttext-Wheel-Shim)
+- [Pyonmttok CP314 Build](Spec-Pyonmttok-CP314-Build)
+- [Pyonmttok Eole Gap](Spec-Pyonmttok-Eole-Gap)
+- [D0 Environment Skeleton Doctor](Spec-D0-Environment-Skeleton-Doctor)
+- [D1 Data Acquisition](Spec-D1-Data-Acquisition)
+- [D2 Human Annotation](Spec-D2-Human-Annotation)
+- [D3 Normalization SentencePiece](Spec-D3-Normalization-SentencePiece)
+- [D4 Filtering Mining](Spec-D4-Filtering-Mining)
+- [D5 Script Converter](Spec-D5-Script-Converter)
+- [D6 Synthetic Data](Spec-D6-Synthetic-Data)
+- [D7 Multilingual Ablations](Spec-D7-Multilingual-Ablations)
+- [D8 Teacher Training](Spec-D8-Teacher-Training)
+- [D9 Document Level](Spec-D9-Document-Level)
+- [D10 Distillation](Spec-D10-Distillation)
+- [D11 Export Serving](Spec-D11-Export-Serving)
+- [D12 Robustness](Spec-D12-Robustness)
+- [D13 Release](Spec-D13-Release)
+- [D14 Maintenance](Spec-D14-Maintenance)
+- [D15 Tiny Pipeline](Spec-D15-Tiny-Pipeline)
+
+**Plans**
+
+- [Phase0 Env Probe](Plan-Phase0-Env-Probe)
+- [Repo Scaffold](Plan-Repo-Scaffold)
+- [Fasttext Wheel Shim](Plan-Fasttext-Wheel-Shim)
+- [Pyonmttok CP314 Build](Plan-Pyonmttok-CP314-Build)
+- [Pyonmttok Eole Gap](Plan-Pyonmttok-Eole-Gap)
+- [D0 Environment Skeleton Doctor](Plan-D0-Environment-Skeleton-Doctor)
+- [D1 Data Acquisition](Plan-D1-Data-Acquisition)
+- [D2 Human Annotation](Plan-D2-Human-Annotation)
+- [D3 Normalization SentencePiece](Plan-D3-Normalization-SentencePiece)
+- [D4 Filtering Mining](Plan-D4-Filtering-Mining)
+- [D5 Script Converter](Plan-D5-Script-Converter)
+- [D6 Synthetic Data](Plan-D6-Synthetic-Data)
+- [D7 Multilingual Ablations](Plan-D7-Multilingual-Ablations)
+- [D8 Teacher Training](Plan-D8-Teacher-Training)
+- [D9 Document Level](Plan-D9-Document-Level)
+- [D10 Distillation](Plan-D10-Distillation)
+- [D11 Export Serving](Plan-D11-Export-Serving)
+- [D12 Robustness](Plan-D12-Robustness)
+- [D13 Release](Plan-D13-Release)
+- [D14 Maintenance](Plan-D14-Maintenance)
+- [D15 Tiny Pipeline](Plan-D15-Tiny-Pipeline)
+
+**Research**
+
+- [Python 314 Stack and Prompt](Research-Python-314-Stack-and-Prompt)
+- [Master Plan D0 D15](Research-Master-Plan-D0-D15)
+- [Mongolian Controls and SPM Tags](Research-Mongolian-Controls-and-SPM-Tags)
+
+**Reference**
+
+- [Stack](Stack)
+- [Verification log](Verification-Log)
+- [State](State)
+- [Decisions](Decisions)
